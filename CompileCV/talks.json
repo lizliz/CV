@@ -1,6 +1,11 @@
 {
   "talks": [
     {
+    "title": "Building Canopies for the Decomposition of Persistence Bundles ",
+    "venue": "SIAM Conference on Mathematics of Data Science, (MDS), Salt Lake City, UT",
+    "date": "Nov 18, 2026"
+    },
+    {
     "title": "Topological Transforms for Shape Comparison",
     "venue": "\\href{https://www.nitmb.org/event/multi-scale-biological-adaptation-to-environmental-variability/}{Multi-scale Biological Adaptation to Environmental Variability}, NITMB, Chicago, IL",
     "date": "Nov 11, 2026"
