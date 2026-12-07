@@ -48,22 +48,6 @@ var researchJSON = {
         },
         {
             "altText": "A figure from the paper.",
-            "arXivLink": "https://doi.org/10.1111/nph.71848",
-            "authors": "Yemeen Ayub, Sarah McGuire-Scullen, Sarah Percival, William N Weaver, Nischal Karki, Wahiba Yahiaoui, Karina Astudillo-Pavon, Alejandra Barrios, Jill C Check, Joel Colchado-Lopez, Benedikt A. Dolgikh, Deborah V. Espinosa-Martinez, Qiuyi Fu, Kevin Manuel Galvan-Lara, J. Noe Garcia-Chavez, Santiago Garcia-Rios, Chloe N Grabb, Geisson E. Guadir-Lara, John C. Hawkins, Chandler L. Hendrickson, Asia T Hightower, Jimena J. Hurtado-Olvera, Sepideh Kianian, James Lennon, Zhuohao Li, Joy Li, Brent Lieb, Jinxin Lin, Patricio Lopez-Sanchez, Mariana Luna-Alvarez, Coral Martinez-Martinez, aura Montemayor-Lara, Nicholas A Moreno, Idowu Arinola Obisesan, Oscar Perez-Flores, Carlos Pimentel-Ruiz, Eduardo Pineda-Hernandez, Connor Purvis, Luke Sharpe, Safa Smail, Farnaz Tajik, Joshua A Temple, Mitchell Ticoras, Jacob K. Trusky, Judson J. Van Wyk, Diana Villarreal-Huerta, Elena Xinyi Wang, Nathan Willey, Julia Zheng, Beronda L. Montgomery, Annabel Romero-Hernandez, Emily B Josephs, Zoe Migicovsky, Luis Diaz-Garcia, Aman Y Husbands, Stephen A Smith, Ziane Laiadi, Robert VanBuren, Alejandra Rougon-Cardoso, Elizabeth Munch, and Daniel H Chitwood",
-            "bibtex": "@article{Ayub2026,<br> author = {Ayub, Yemeen and McGuire-Scullen, Sarah and Percival, Sarah and Weaver, William N and Karki, Nischal and Yahiaoui, Wahiba and Astudillo-Pavon, Karina and Barrios, Alejandra and Check, Jill C and Colchado-Lopez, Joel and Dolgikh, Benedikt A. and Espinosa-Martinez, Deborah V. and Fu, Qiuyi and Galvan-Lara, Kevin Manuel and Garcia-Chavez, J. Noe and Garcia-Rios, Santiago and Grabb, Chloe N and Guadir-Lara, Geisson E. and Hawkins, John C. and Hendrickson, Chandler L. and Hightower, Asia T and Hurtado-Olvera, Jimena J. and Kianian, Sepideh and Lennon, James and Li, Zhuohao and Li, Joy and Lieb, Brent and Lin, Jinxin and Lopez-Sanchez, Patricio and Luna-Alvarez, Mariana and Martinez-Martinez, Coral and Montemayor-Lara, aura and Moreno, Nicholas A and Obisesan, Idowu Arinola and Perez-Flores, Oscar and Pimentel-Ruiz, Carlos and Pineda-Hernandez, Eduardo and Purvis, Connor and Sharpe, Luke and Smail, Safa and Tajik, Farnaz and Temple, Joshua A and Ticoras, Mitchell and Trusky, Jacob K. and Van Wyk, Judson J. and Villarreal-Huerta, Diana and Wang, Elena Xinyi and Willey, Nathan and Zheng, Julia and Montgomery, Beronda L. and Romero-Hernandez, Annabel and Josephs, Emily B and Migicovsky, Zoe and Diaz-Garcia, Luis and Husbands, Aman Y and Smith, Stephen A and Laiadi, Ziane and VanBuren, Robert and Rougon-Cardoso, Alejandra and Munch, Elizabeth and Chitwood, Daniel H},<br> doi = {10.1111/nph.71848},<br> journal = {To appear: New Phytologist},<br> month = {April},<br> publisher = {openRxiv},<br> title = {The Euler Characteristic Transform Enables Classification of Complex Plant Shapes and Prediction of Leaf Venation from Blade Geometry},<br> year = {2026}<br>}<br>",
-            "collapseLabel": "Ayub2026",
-            "date": 2026,
-            "image": "../img/Ayub2026.png",
-            "keywords": [
-                "Plants",
-                "DirTrans"
-            ],
-            "publishedLink": "https://doi.org/10.1111/nph.71848",
-            "title": "The Euler Characteristic Transform Enables Classification of Complex Plant Shapes and Prediction of Leaf Venation from Blade Geometry",
-            "venue": "To appear: New Phytologist"
-        },
-        {
-            "altText": "A figure from the paper.",
             "arXivLink": "https://doi.org/10.21105/joss.09691",
             "authors": "Yemeen Ayub, Elizabeth Munch, Sarah McGuire Scullen, and Daniel H. Chitwood",
             "bibtex": "@article{Ayub2026a,<br> author = {Ayub, Yemeen and Munch, Elizabeth and Scullen, Sarah McGuire and Chitwood, Daniel H.},<br> doi = {10.21105/joss.09691},<br> issn = {2475-9066},<br> journal = {Journal of Open Source Software},<br> month = {April},<br> number = {120},<br> pages = {9691},<br> publisher = {The Open Journal},<br> title = {ect: A Python Package for the Euler Characteristic Transform},<br> volume = {11},<br> year = {2026}<br>}<br>",
@@ -153,6 +137,38 @@ var researchJSON = {
             ],
             "title": "Updating a Discrete Morse Vector Field for a Lower Star Filtration Vineyard",
             "venue": "arXiv:2609.31954"
+        },
+        {
+            "altText": "A figure from the paper.",
+            "arXivLink": "https://doi.org/10.1111/nph.71848",
+            "authors": "Yemeen Ayub, Sarah McGuire-Scullen, Sarah Percival, William N Weaver, Nischal Karki, Wahiba Yahiaoui, Karina Astudillo-Pavon, Alejandra Barrios, Jill C Check, Joel Colchado-Lopez, Benedikt A. Dolgikh, Deborah V. Espinosa-Martinez, Qiuyi Fu, Kevin Manuel Galvan-Lara, J. Noe Garcia-Chavez, Santiago Garcia-Rios, Chloe N Grabb, Geisson E. Guadir-Lara, John C. Hawkins, Chandler L. Hendrickson, Asia T Hightower, Jimena J. Hurtado-Olvera, Sepideh Kianian, James Lennon, Zhuohao Li, Joy Li, Brent Lieb, Jinxin Lin, Patricio Lopez-Sanchez, Mariana Luna-Alvarez, Coral Martinez-Martinez, aura Montemayor-Lara, Nicholas A Moreno, Idowu Arinola Obisesan, Oscar Perez-Flores, Carlos Pimentel-Ruiz, Eduardo Pineda-Hernandez, Connor Purvis, Luke Sharpe, Safa Smail, Farnaz Tajik, Joshua A Temple, Mitchell Ticoras, Jacob K. Trusky, Judson J. Van Wyk, Diana Villarreal-Huerta, Elena Xinyi Wang, Nathan Willey, Julia Zheng, Beronda L. Montgomery, Annabel Romero-Hernandez, Emily B Josephs, Zoe Migicovsky, Luis Diaz-Garcia, Aman Y Husbands, Stephen A Smith, Ziane Laiadi, Robert VanBuren, Alejandra Rougon-Cardoso, Elizabeth Munch, and Daniel H Chitwood",
+            "bibtex": "@article{Ayub2026,<br> author = {Ayub, Yemeen and McGuire-Scullen, Sarah and Percival, Sarah and Weaver, William N and Karki, Nischal and Yahiaoui, Wahiba and Astudillo-Pavon, Karina and Barrios, Alejandra and Check, Jill C and Colchado-Lopez, Joel and Dolgikh, Benedikt A. and Espinosa-Martinez, Deborah V. and Fu, Qiuyi and Galvan-Lara, Kevin Manuel and Garcia-Chavez, J. Noe and Garcia-Rios, Santiago and Grabb, Chloe N and Guadir-Lara, Geisson E. and Hawkins, John C. and Hendrickson, Chandler L. and Hightower, Asia T and Hurtado-Olvera, Jimena J. and Kianian, Sepideh and Lennon, James and Li, Zhuohao and Li, Joy and Lieb, Brent and Lin, Jinxin and Lopez-Sanchez, Patricio and Luna-Alvarez, Mariana and Martinez-Martinez, Coral and Montemayor-Lara, aura and Moreno, Nicholas A and Obisesan, Idowu Arinola and Perez-Flores, Oscar and Pimentel-Ruiz, Carlos and Pineda-Hernandez, Eduardo and Purvis, Connor and Sharpe, Luke and Smail, Safa and Tajik, Farnaz and Temple, Joshua A and Ticoras, Mitchell and Trusky, Jacob K. and Van Wyk, Judson J. and Villarreal-Huerta, Diana and Wang, Elena Xinyi and Willey, Nathan and Zheng, Julia and Montgomery, Beronda L. and Romero-Hernandez, Annabel and Josephs, Emily B and Migicovsky, Zoe and Diaz-Garcia, Luis and Husbands, Aman Y and Smith, Stephen A and Laiadi, Ziane and VanBuren, Robert and Rougon-Cardoso, Alejandra and Munch, Elizabeth and Chitwood, Daniel H},<br> doi = {10.1111/nph.71848},<br> journal = {To appear: New Phytologist},<br> month = {April},<br> publisher = {openRxiv},<br> title = {The Euler Characteristic Transform Enables Classification of Complex Plant Shapes and Prediction of Leaf Venation from Blade Geometry},<br> year = {2026}<br>}<br>",
+            "collapseLabel": "Ayub2026",
+            "date": 2026,
+            "image": "../img/Ayub2026.png",
+            "keywords": [
+                "Plants",
+                "DirTrans"
+            ],
+            "publishedLink": "https://doi.org/10.1111/nph.71848",
+            "title": "The Euler Characteristic Transform Enables Classification of Complex Plant Shapes and Prediction of Leaf Venation from Blade Geometry",
+            "venue": "To appear: New Phytologist"
+        },
+        {
+            "abstract": "The functional distortion distance compares two Reeb graphs through a pair of continuous maps, providing explicit point-to-point correspondences that support interpretable comparisons of graph-based topological summaries. Computing this distance is NP-hard, and, to our knowledge, no available implementation constructs such maps. Recent work computes interleavings between mapper graphs via integer linear programming, yielding maps from each graph to a smoothed version of the other. Building on these advances, we construct combinatorial functional distortion maps directly between the original graphs from an n-interleaving and develop an algorithm to compute the distortion of a given map pair exactly. By constructing and evaluating specific map pairs, our approach provides explicit correspondences with precisely quantified distortion and computable upper bounds on the functional distortion distance. These tools support direct comparison and exploration of relationships between mapper graphs. We provide an implementation and a metro-map-style visualization of the maps, and evaluate on examples with known functional distortion distances.",
+            "altText": "A figure from the paper.",
+            "arXivLink": "https://arxiv.org/abs/2612.06797",
+            "authors": "Ishika Ghosh, Elizabeth Munch, Sarah Percival, and Bei Wang",
+            "bibtex": "@article{Ghosh2026,<br> archiveprefix = {arXiv},<br> author = {Ghosh, Ishika and Munch, Elizabeth and Percival, Sarah and Wang, Bei},<br> copyright = {arXiv.org perpetual, non-exclusive license},<br> doi = {10.48550/ARXIV.2612.06797},<br> eprint = {2612.06797},<br> month = {December},<br> primaryclass = {cs.CG},<br> publisher = {arXiv},<br> title = {Constructing Functional Distortion Maps from Mapper Graph Interleavings},<br> year = {2026}<br>}<br>",
+            "collapseLabel": "Ghosh2026",
+            "date": 2026,
+            "image": "../img/Ghosh2026.png",
+            "keywords": [
+                "Graph",
+                "Interleaving"
+            ],
+            "title": "Constructing Functional Distortion Maps from Mapper Graph Interleavings",
+            "venue": "arXiv:2612.06797"
         },
         {
             "abstract": "Cells communicate with one another through a variety of signaling mechanisms. Exchange of information via these mechanisms allows cells to coordinate their behaviour and respond to environmental stress and other stimuli. To facilitate quantitative understanding of complex spatiotemporal signaling activity, we developed Geometric Scattering Trajectory Homology, a general framework that encapsulates time-lapse signals on a cell adjacency graph in a low-dimensional trajectory. We tested this framework using computational models of collective oscillations and calcium signaling in the Drosophila wing imaginal disc, as well as experimental data, including in vitro ERK signaling in human mammary epithelial cells and in vivo calcium signaling from the mouse epidermis and visual cortex. We found that the geometry and topology of the trajectory are related to the degree of synchrony (over space and time), intensity, speed, and quasi-periodicity of the signaling pattern. We recovered model parameters and experimental conditions by training neural networks on trajectory data, showing that our approach preserves information that characterizes various cell types, tissues and drug treatments. We envisage the applicability of our framework in various biological contexts to generate new insights into cell communication.",
